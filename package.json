@@ -8,14 +8,14 @@
     "preview": "vitepress preview"
   },
   "devDependencies": {
-    "@eox/pages-theme-eox": "^1.9.0",
+    "@eox/pages-theme-eox": "^2.4.0",
     "vitepress": "^1.6.3"
   },
   "dependencies": {
-    "@eodash/eodash": "5.10.0",
-    "@eox/storytelling": "^1.13.1"
+    "@eodash/eodash": "https://pkg.pr.new/eodash/eodash/@eodash/eodash@bb3325b",
+    "@eox/storytelling": "^1.15.0"
   },
   "overrides": {
-    "@eodash/stac": "^0.2.0"
+    "@eodash/stac": "https://pkg.pr.new/eodash/eodash/@eodash/stac@bb3325b"
   }
 }

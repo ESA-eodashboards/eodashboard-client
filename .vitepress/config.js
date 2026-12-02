@@ -24,6 +24,11 @@ export default defineConfig({
   themeConfig: {
     theme: {
       brandConfig: {
+        analytics: {
+          activity: {
+            preset: "all",
+          },
+        },
         legal: {
           about: "/about",
           termsAndConditions: "/terms_and_conditions",
