@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as a}from"./chunks/framework.Bt38FkLl.js";const d=JSON.parse('{"title":"Our Team","description":"","frontmatter":{"layout":"team","title":"Our Team","hero":true},"headers":[],"relativePath":"team.md","filePath":"team.md"}'),r={name:"team.md"};function o(m,s,c,n,i,p){return t(),a("div")}const l=e(r,[["render",o]]);export{d as __pageData,l as default};
