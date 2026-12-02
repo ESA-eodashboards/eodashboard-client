@@ -1,0 +1,1 @@
+import{_ as t,o as e,c as a}from"./chunks/framework.CfpwWWxs.js";const l=JSON.parse('{"title":"Tags","description":"","frontmatter":{"layout":"tags","title":"Tags","hero":true},"headers":[],"relativePath":"tag.md","filePath":"tag.md"}'),r={name:"tag.md"};function o(s,c,n,i,p,_){return e(),a("div")}const m=t(r,[["render",o]]);export{l as __pageData,m as default};
