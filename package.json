@@ -12,10 +12,11 @@
     "vitepress": "^1.6.3"
   },
   "dependencies": {
-    "@eodash/eodash": "https://pkg.pr.new/eodash/eodash/@eodash/eodash@bb3325b",
+    "@eodash/eodash": "https://pkg.pr.new/eodash/eodash/@eodash/eodash@8644a87",
     "@eox/storytelling": "^1.15.0"
   },
   "overrides": {
-    "@eodash/stac": "https://pkg.pr.new/eodash/eodash/@eodash/stac@bb3325b"
+    "@eodash/stac": "https://pkg.pr.new/eodash/eodash/@eodash/stac@8644a87",
+    "@eox/chart": "https://pkg.pr.new/EOX-A/EOxElements/@eox/chart@785370c"
   }
 }
