@@ -27,7 +27,7 @@
       const response = await fetch('https://esa-eodashboards.github.io/eodashboard-notebooks/notebooks.json');
       const results = await response.json();
       results.forEach((res)=>{
-        if (res.image.startsWith('build')){
+        if (res.image && res.image.startsWith('build')){
           // Adapt image urls in case locally built and not absolute
           res.image = 'https://esa-eodashboards.github.io/eodashboard-notebooks/'+res.image
         }
